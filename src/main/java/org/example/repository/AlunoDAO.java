@@ -1,4 +1,4 @@
-package org.example.service.DAO;
+package org.example.repository;
 
 import org.example.config.Conexao;
 import org.example.model.Aluno;

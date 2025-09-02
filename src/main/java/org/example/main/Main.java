@@ -1,7 +1,5 @@
 package org.example.main;
 
-import org.example.model.Usuario;
-import org.example.service.DAO.UsuarioDAO;
 import org.example.view.MenuView;
 
 import java.util.Scanner;

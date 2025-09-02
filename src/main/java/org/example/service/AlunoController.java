@@ -1,4 +1,5 @@
 package org.example.service;
 
-public class Delete {
+public class AlunoController {
+
 }

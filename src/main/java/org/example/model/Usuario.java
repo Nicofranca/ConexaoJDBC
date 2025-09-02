@@ -3,6 +3,8 @@ package org.example.model;
 public class Usuario {
     private String nome;
     private String email;
+    private int id;
+
 
     public int getId() {
         return id;
@@ -12,14 +14,13 @@ public class Usuario {
         this.id = id;
     }
 
-    private int id;
-
-    public  Usuario(String nome, String email){
+    public Usuario(String nome, String email){
         this.nome = nome;
         this.email = email;
     }
 
-    public  Usuario(int id, String nome, String email){
+    public Usuario(int id, String nome, String email){
+        this.id = id;
         this.nome = nome;
         this.email = email;
     }

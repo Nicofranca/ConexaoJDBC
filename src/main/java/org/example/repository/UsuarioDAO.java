@@ -1,4 +1,4 @@
-package org.example.service.DAO;
+package org.example.repository;
 
 import org.example.config.Conexao;
 import org.example.model.Usuario;
@@ -76,5 +76,25 @@ public class UsuarioDAO {
         return usuarios;
     }
 
+    public static Usuario listarporID(int id) {
+        String sql = "SELECT id, nome, email FROM usuarios WHERE id = ?";
+        int newID = 0;
+        String nome = "";
+        String email = "";
 
+        try (Connection conn = Conexao.conectar(); PreparedStatement stmt = conn.prepareStatement(sql)) {
+            stmt.setInt(1, id);
+
+            ResultSet rs = stmt.executeQuery();
+
+            if (rs.next()) {
+                newID = rs.getInt("id");
+                nome = rs.getString("nome");
+                email = rs.getString("email");
+            }
+        } catch (Exception e) {
+        e.printStackTrace();
+    }
+            return new Usuario(newID, nome, email);
+    }
 }

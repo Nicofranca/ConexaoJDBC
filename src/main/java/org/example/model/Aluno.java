@@ -1,9 +1,18 @@
 package org.example.model;
 
 public class Aluno {
+    private int id;
     private String nome;
     private String matricula;
     private String curso;
+
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
 
     public String getNome() {
         return nome;
@@ -29,7 +38,8 @@ public class Aluno {
         this.curso = curso;
     }
 
-    public Aluno(String nome, String Matricula, String Curso){
+    public Aluno(int id, String nome, String Matricula, String Curso){
+        this.id = id;
         this.nome = nome;
         this.matricula = matricula;
         this.curso = curso;
