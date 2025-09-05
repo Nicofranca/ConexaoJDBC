@@ -81,7 +81,7 @@ public class AlunoDAO {
         return alunos;
     }
 
-    public static listarporID(String matricula){
+    public static Aluno listarporID(String matricula){
         String sql = "SELECT id, nome, matricula, curso WHERE matricula = ?";
         int id = 0;
         String nome = "";
